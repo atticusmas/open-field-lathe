@@ -1,0 +1,91 @@
+{
+  "about": "lathe: a passive program equaliser in the unit's effect lists (level 8, values as heard at level 10), after the 1950s tube program EQs: a low boost and a low cut at one switch frequency (20, 30, 60, 100 Hz), a high peak with its bandwidth (3 to 16 kHz), a high cut shelf (5, 10, 20 kHz), and the tube make-up stage's faint colour. The network's response comes from a nodal model of the original's published network (scripts/pultec_net.py, research/eq/pultec-references.md). Its page is put together on the unit from TE's own master EQ page; on fx train 26 and later its wagon carries a drawing of its own (a cutting lathe). A card only: no place of the firmware. Local, dev.",
+  "name": "lathe",
+  "version": 3,
+  "interface": 1,
+  "build": "build_lathe",
+  "sources": [
+    "lathe/lathe.cpp",
+    "lathe/lathe_card.s",
+    "lathe/lathe_pictures.s"
+  ],
+  "works_with": [],
+  "serves": [],
+  "exports": [],
+  "pictures": [
+    {
+      "name": "lathe.svg",
+      "file": "lathe/lathe.svg.make"
+    }
+  ],
+  "card": {
+    "level": 10,
+    "frame": "lathe_frame",
+    "pick": null,
+    "pictures": true,
+    "input": "lathe_input",
+    "folders": [],
+    "asks": [
+      {
+        "kind": "effect",
+        "name": "lathe",
+        "rides": "cwo",
+        "mono": false,
+        "tails": false,
+        "wagons": true,
+        "cycles": 46000,
+        "state_bytes": 256,
+        "state_align": 8,
+        "process": "lathe_process",
+        "reset": "lathe_reset",
+        "shown": "lathe_shown",
+        "params": [
+          {
+            "name": "low boost",
+            "low": 0,
+            "high": 100,
+            "start": 0
+          },
+          {
+            "name": "low atten",
+            "low": 0,
+            "high": 100,
+            "start": 0
+          },
+          {
+            "name": "high boost",
+            "low": 0,
+            "high": 100,
+            "start": 0
+          },
+          {
+            "name": "high atten",
+            "low": 0,
+            "high": 100,
+            "start": 0
+          }
+        ],
+        "wagon": "lathe_wagon_art"
+      },
+      {
+        "kind": "keeps",
+        "name": "lathe",
+        "changed": "lathe_changed",
+        "keys": [
+          {
+            "name": "lathe_sw",
+            "files": [
+              "synth",
+              "drum",
+              "master"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "marks": [],
+  "named": true,
+  "sum": true,
+  "path": null
+}

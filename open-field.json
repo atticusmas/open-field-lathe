@@ -1,0 +1,12 @@
+{
+ "about": "What of open-field lathe is built with, and nothing else of it: its tools, its linker scripts, the base's card header and its profile of OS 1.7.3, at this commit of open-field's main. build.py takes them from a checkout's history.",
+ "repository": "https://github.com/LaP0573/open-field",
+ "commit": "8ea4efc1a1c6dbfcadd0fcb54fca6579efd80d56",
+ "headers": [
+  "module/build_r6e_card.h",
+  "module/op1f_wagon_art.h"
+ ],
+ "profiles": [
+  "profiles/op1f-1.7.3.json"
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "about": "The size and SHA-256 lathe.pack must have. build.py holds each build to them; build.py --update writes them anew.",
+ "files": {
+  "lathe.pack": {
+   "bytes": 1613812,
+   "sha256": "34f841e677d4510679d579c5e77554d63f83f308cdc15feaeffc1a19ff51c1a5"
+  }
+ }
+}
