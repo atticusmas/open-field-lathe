@@ -1,5 +1,7 @@
 # lathe
 
+[![Ko-fi: tips welcome](https://img.shields.io/badge/Ko--fi-tips%20welcome-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/antinomicus)
+
 A passive program equaliser for the OP-1 Field, in the unit's own lists of effects. It is modelled on the 1950s tube program EQs: a passive LC network and a tube make-up stage. Its sections:
 
 - a low boost and a low cut, both at one switch frequency;
